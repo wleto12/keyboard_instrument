@@ -1,0 +1,26 @@
+.xl-type {
+  font-size: 100px;
+  font-family: Verdana;
+  ;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+   font-family: Verdana;
+
+}
+
+#my-text {
+  transition: opacity 100ms ease;
+}
+
+#my-image {
+  opacity: 0;                  /* start hidden */
+  transition: opacity 1000ms ease; /* fade timing */
+  height: 50vh;
+
+}
